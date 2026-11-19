@@ -1,0 +1,23 @@
+{
+    "name": "mv01",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "dev": "tauri dev",
+        "build": "tauri build --no-bundle",
+        "postbuild": "node scripts/copy-build.cjs",
+        "tauri": "tauri"
+    },
+    "devDependencies": {
+        "@tauri-apps/cli": "^2"
+    },
+    "main": "index.html",
+    "js-flags": "--expose-gc",
+    "window": {
+        "title": "",
+        "toolbar": false,
+        "width": 1280,
+        "height": 960,
+        "icon": "icon/icon.png"
+    }
+}

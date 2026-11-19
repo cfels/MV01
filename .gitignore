@@ -1,0 +1,6 @@
+/node_modules/
+/.tauri-dist/
+/src-tauri/target/
+/src-tauri/gen/schemas/
+/*-Tauri.exe
+/rouka_idk.exe

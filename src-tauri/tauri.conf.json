@@ -1,0 +1,39 @@
+{
+    "$schema": "https://schema.tauri.app/config/2",
+    "productName": "MV01",
+    "version": "1.0.0",
+    "identifier": "com.mox.mv01",
+    "build": {
+        "beforeDevCommand": "node scripts/prepare-assets.cjs",
+        "beforeBuildCommand": "node scripts/prepare-assets.cjs",
+        "frontendDist": "../.tauri-dist"
+    },
+    "app": {
+        "windows": [
+            {
+                "label": "main",
+                "title": "廊下で鬼ごっこ！",
+                "width": 1280,
+                "height": 960,
+                "minWidth": 640,
+                "minHeight": 480,
+                "center": true,
+                "preventOverflow": true,
+                "resizable": true,
+                "dragDropEnabled": false,
+                "backgroundColor": "#000000"
+            }
+        ],
+        "security": {
+            "capabilities": [],
+            "csp": "default-src 'self'; script-src 'self' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; media-src 'self' blob:; connect-src 'self' ipc: http://ipc.localhost; object-src 'none'; base-uri 'none'; frame-src 'none'"
+        }
+    },
+    "bundle": {
+        "active": false,
+        "icon": [
+            "icons/icon.ico",
+            "../icon/icon.png"
+        ]
+    }
+}
